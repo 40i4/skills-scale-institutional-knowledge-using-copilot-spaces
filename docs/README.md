@@ -1,0 +1,9 @@
+OctoAcme — Project Management Overview
+
+OctoAcme runs projects through a staged, lightweight lifecycle that starts with a concise initiation (a one‑pager) to confirm purpose, stakeholders, and measurable success criteria. Once approved, planning turns the initiative into a prioritized backlog with clear acceptance criteria, estimates, a Definition of Done, and a release plan. Templates and checklists are used to make scope and handoffs explicit before work begins so the team can start execution with aligned expectations.
+
+Execution follows an explicit board workflow (Backlog → Ready → In Progress → In Review → QA → Done) and a disciplined PR process: keep PRs small when possible, include the issue link and acceptance criteria in PR descriptions, require CI (tests and linting) to pass, and ensure approvals are obtained before merging. Team rhythm includes daily standups for blockers and progress, weekly delivery syncs for status and risks, and demos and retrospectives at the end of sprints or milestones.
+
+Roles are clearly defined: Product Managers own outcomes and success metrics, Project Managers coordinate delivery and communication, Developers build and test features, QA validates acceptance criteria, and Stakeholders provide input and approvals. Regular touchpoints (PM+PdM syncs, delivery standups, and monthly stakeholder updates) and communication templates reduce friction and keep everyone aligned.
+
+Quality and release practices are integrated into the workflow and CI: unit and integration tests, end‑to‑end smoke tests for critical flows, security scanning, and manual QA where needed. Pre‑release checks (passing CI/security scans, release notes, rollback plan) and a deployment checklist guide releases; risk management uses a Risk Register and escalation paths (team → PM → Product Lead → Sponsor) to surface and resolve issues quickly.
